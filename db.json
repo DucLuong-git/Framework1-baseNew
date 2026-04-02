@@ -1,0 +1,28 @@
+{
+  "stories": [
+    {
+      "name": "hahahahah",
+      "price": 12,
+      "category": "kakakakak",
+      "author": "ahhaahah",
+      "views": 3,
+      "id": 12
+    },
+    {
+      "name": "onae pe",
+      "price": 199999,
+      "category": "hahahahah",
+      "author": "hahahahah",
+      "views": 9999999,
+      "id": 14
+    }
+  ],
+  "users": [
+    {
+      "email": "lt1739274@gmail.com",
+      "password": "$2a$10$aX649FzJlXhvGxrNCyHfEeW69DVn8lEDDXbmShGSum5ycBE.t4kUy",
+      "name": "ban ngu",
+      "id": 1
+    }
+  ]
+}
