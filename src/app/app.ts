@@ -1,19 +1,31 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { Component, OnInit } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet, Router } from '@angular/router';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive],
+  standalone: true,
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, CommonModule],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
-export class App {
-  title = 'my-app';
-  fullName = 'hoadv21';
-  age: number = 10;
+export class App implements OnInit {
+  isLogin: boolean = false;
 
-  sayHello() {
-    console.log('hello ');
-    alert('hello ' + this.fullName);
+  constructor(private router: Router) {}
+
+  ngOnInit() {
+    this.checkLogin();
+  }
+
+  checkLogin() {
+    this.isLogin = !!localStorage.getItem("token");
+  }
+
+  logout() {
+    localStorage.removeItem("token");
+    localStorage.removeItem("user");
+    this.isLogin = false;
+    this.router.navigateByUrl("/login");
   }
 }

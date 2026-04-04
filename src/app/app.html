@@ -13,8 +13,19 @@
     </div>
 
     <div class="hidden md:flex items-center space-x-6">
-<a routerLink="/login" class="hover:text-gray-200">Đăng nhập</a>
-<a routerLink="/register" class="hover:text-gray-200">Đăng ký</a>
+ <ng-container *ngIf="!isLogin; else loggedIn">
+    <a routerLink="/login" class="hover:text-gray-200">Đăng nhập</a>
+    <a routerLink="/register" class="hover:text-gray-200">Đăng ký</a>
+  </ng-container>
+
+  <ng-template #loggedIn>
+    <button 
+      (click)="logout()" 
+      class="bg-red-500 px-3 py-1 rounded hover:bg-red-600"
+    >
+      Logout
+    </button>
+  </ng-template>
     </div>
   </div>
 </nav>

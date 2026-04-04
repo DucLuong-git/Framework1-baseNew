@@ -31,8 +31,8 @@ export class Register {
 
     this.http.post(`http://localhost:3000/users`, this.registerForm.getRawValue()).subscribe({
       next: () => {
-        this.success = 'đăng kí thành công';
-        this.router.navigateByUrl('/');
+        alert ('đăng kí thành công');
+        this.router.navigateByUrl('/login');
       },
       error: () => {
         this.error = 'đăng kí thất bại';

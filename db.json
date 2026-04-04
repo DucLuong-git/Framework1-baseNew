@@ -23,6 +23,24 @@
       "password": "$2a$10$aX649FzJlXhvGxrNCyHfEeW69DVn8lEDDXbmShGSum5ycBE.t4kUy",
       "name": "ban ngu",
       "id": 1
+    },
+    {
+      "email": "kakshd@gmail.com",
+      "password": "$2a$10$/9GYtX7.EiM6krxmUmWEcuWAbGgBb57voRA/DVRr01gsznsAu5o0a",
+      "name": "vansa",
+      "id": 2
+    },
+    {
+      "email": "hhahaha@gmail.com",
+      "password": "$2a$10$.HLHV0tXJ4Ykquc2t9UYmuX/nyZff2zpPkZTKxaF35os3ojT0TZ3u",
+      "name": "luong",
+      "id": 3
+    },
+    {
+      "email": "vanban@gmail.com",
+      "password": "$2a$10$PMlrgVDCakrg0ZtpZRVEwOsSt4BIEFrISS8FtABvEYPHkHZUKF2hu",
+      "name": "ban ăn cut",
+      "id": 4
     }
   ]
 }
